@@ -1,0 +1,41 @@
+# ============================================
+# Backend
+# ============================================
+back/node_modules/
+back/.env
+back/*.log
+back/backup/
+back/temp/
+back/public/
+
+# ============================================
+# Frontend
+# ============================================
+front/node_modules/
+front/.env
+front/dist/
+front/build/
+front/*.log
+
+# ============================================
+# General
+# ============================================
+node_modules/
+.env
+*.log
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+*.iml
+dist/
+build/
+
+# ============================================
+# Docker
+# ============================================
+*.tar
+*.pid
+.dockerignore
